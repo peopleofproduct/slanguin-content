@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "drops": [
+    {
+      "dropId": "drop-2026-47",
+      "weekOf": "2026-W47",
+      "publishedAt": "2026-11-16",
+      "pack": {
+        "schemaVersion": 1,
+        "id": "drop-2026-47",
+        "order": 100,
+        "title": "Trend Drop · W47",
+        "description": "Six terms rising on feeds right now.",
+        "xpPerExercise": 12,
+        "terms": [
+          {
+            "id": "aura-farming",
+            "term": "aura farming",
+            "meaning": "Doing things mainly to look cool and gain 'aura points' — invisible clout.",
+            "example": "He leaned on the railing in silence for an hour. Pure aura farming.",
+            "origin": "TikTok and Instagram in 2024–2025, growing out of 'aura points' jokes that rate how cool someone seems.",
+            "usageTip": "Said jokingly about someone curating their mystique — usually teasing, not mean.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "six-seven",
+            "term": "67",
+            "meaning": "A nonsense answer and chant — 'six seven' — yelled with palms up, mostly for the bit.",
+            "example": "\"How tall are you?\" \"Six seven.\" *palms go up*",
+            "origin": "From Skrilla's 2024 track 'Doot Doot (6 7)'; the meme exploded through basketball edits and TikTok in 2025.",
+            "usageTip": "It means nothing — that's the joke. Deploy when someone asks a number question.",
+            "rating": "clean",
+            "status": "mainstream"
+          },
+          {
+            "id": "unc-status",
+            "term": "unc status",
+            "meaning": "Reaching 'uncle' age — officially old in the eyes of younger people.",
+            "example": "She didn't know the dance? Bro reached unc status.",
+            "origin": "Short for 'uncle' in African American Vernacular English, where unc is an affectionate elder term; flipped into a teasing age label online.",
+            "usageTip": "Self-deprecating when you hit your late twenties; teasing when said about someone else.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "clock-it",
+            "term": "clock it",
+            "meaning": "To notice or call out something — usually something slick someone tried to hide.",
+            "example": "\"He rehearsed that comeback all week.\" \"Yeah, I clocked it.\"",
+            "origin": "From 'clock' meaning to notice — long-running in Black and ballroom slang, back in heavy rotation on social feeds.",
+            "usageTip": "'Clocked it' when you caught something; 'clock it' as a challenge to pay attention.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "chopped",
+            "term": "chopped",
+            "meaning": "Unattractive — usually said about someone's look or fit.",
+            "example": "The haircut is honestly a little chopped, not gonna lie.",
+            "origin": "Gen Alpha slang that surged on TikTok and in schools through 2025 — a harsher, brisker cousin of 'mid'.",
+            "usageTip": "Blunt. Fine for clothes and haircuts, mean about actual people — read the room.",
+            "rating": "mild",
+            "status": "rising"
+          },
+          {
+            "id": "big-back",
+            "term": "big back",
+            "meaning": "Someone who eats a lot, or the act of eating a huge amount — 'big back activities'.",
+            "example": "Third plate at the buffet — big back behavior, respect.",
+            "origin": "Playground and social slang that took off in 2024–2025; 'big back' describes appetite as a personality trait.",
+            "usageTip": "Self-deprecating is safest. Said about a friend it can sting — keep it playful.",
+            "rating": "mild",
+            "status": "rising"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "d47-e1",
+            "type": "meaning",
+            "termId": "aura-farming",
+            "prompt": "Your friend stands perfectly still on a rooftop at golden hour 'for the vibe'. That's…",
+            "options": [
+              "aura farming",
+              "big back behavior",
+              "unc status",
+              "clocking it"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d47-e2",
+            "type": "chat_reply",
+            "termId": "six-seven",
+            "chat": [
+              {
+                "from": "Rae",
+                "text": "yo how many points did he drop?"
+              },
+              {
+                "from": "Sam",
+                "text": "guess"
+              }
+            ],
+            "options": [
+              "67",
+              "unc status",
+              "chopped"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d47-e3",
+            "type": "meaning",
+            "termId": "unc-status",
+            "prompt": "When someone says you've reached 'unc status' they mean you…",
+            "options": [
+              "became someone's actual uncle",
+              "are officially old in their eyes",
+              "got promoted",
+              "leveled up your slang"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d47-e4",
+            "type": "vibe_check",
+            "termId": "clock-it",
+            "sentence": "He hid the screenshot folder fast — I clocked it immediately.",
+            "natural": true,
+            "explanation": "'Clocked it' = noticed it. The speaker caught the suspicious move right away."
+          },
+          {
+            "id": "d47-e5",
+            "type": "chat_reply",
+            "termId": "big-back",
+            "chat": [
+              {
+                "from": "Jae",
+                "text": "just finished my fourth taco plate"
+              },
+              {
+                "from": "Mo",
+                "text": "no way you ate all that"
+              }
+            ],
+            "options": [
+              "big back activities 🍽️",
+              "aura farming",
+              "67"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d47-e6",
+            "type": "vibe_check",
+            "termId": "chopped",
+            "sentence": "Your best friend's new tattoo is genuinely beautiful, so you call it chopped.",
+            "natural": false,
+            "explanation": "'Chopped' means unattractive — calling beautiful work 'chopped' is backwards unless the joke is clear."
+          }
+        ]
+      }
+    },
+    {
+      "dropId": "drop-2026-48",
+      "weekOf": "2026-W48",
+      "publishedAt": "2026-11-23",
+      "pack": {
+        "schemaVersion": 2,
+        "id": "drop-2026-48",
+        "order": 101,
+        "title": "Word of the Year Special",
+        "description": "The dictionaries have spoken: six terms from this year's picks and the human-vs-AI conversation they kicked off.",
+        "xpPerExercise": 12,
+        "terms": [
+          {
+            "id": "human",
+            "term": "human",
+            "meaning": "A badge meaning 'a person made this' — stamped on art, writing and posts to prove no AI was involved.",
+            "example": "\"Love the sketch.\" \"Thanks — it's human. No AI on this one.\"",
+            "origin": "Cambridge Dictionary's Word of the Year pick, chosen as AI-generated content flooded feeds; now used as a proud provenance label.",
+            "usageTip": "Shows up in bios and captions as a flex of authenticity — 'certified human' is the emphatic version.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "glazing",
+            "term": "glazing",
+            "meaning": "Praising someone way past what they did — excessive, over-the-top hyping.",
+            "example": "\"He remembered my coffee order.\" \"Okay but stop glazing him, he put it on an app.\"",
+            "origin": "Streamer and meme culture in the mid-2020s — the classic line is 'stop glazing', telling someone to ease off the worship.",
+            "usageTip": "Almost always used to call someone OUT for praising too hard — you don't 'glaze' proudly, you accuse.",
+            "rating": "cheeky",
+            "status": "mainstream"
+          },
+          {
+            "id": "dead-internet",
+            "term": "dead internet",
+            "meaning": "The claim — half theory, half observation — that most traffic, posts and replies online are bots and AI, not people.",
+            "example": "Three hundred comments and not one sounds human? Dead internet vibes.",
+            "origin": "An old conspiracy-flavoured theory that went mainstream as AI-generated content exploded — now shorthand for 'this corner of the internet feels automated'.",
+            "usageTip": "Usually said jokingly about suspicious comment sections — 'dead internet theory' is the full name.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "npc",
+            "term": "NPC",
+            "meaning": "A real person who seems to run on a script — predictable, generic, like a game character repeating canned lines.",
+            "example": "Ask him anything and he answers 'it is what it is'. Total NPC.",
+            "origin": "From 'non-player character' in games — jumped to internet slang for people who seem unscripted-proof. Finish this app's trail and you're officially not one.",
+            "usageTip": "Teasing but dismissive — fine about strangers and stereotypes, harsh about actual friends.",
+            "rating": "cheeky",
+            "status": "mainstream"
+          },
+          {
+            "id": "dopamine-menu",
+            "term": "dopamine menu",
+            "meaning": "A personal menu of quick, genuinely-good mood boosters to reach for instead of the doomscroll.",
+            "example": "Feeling fried. Picking 'ten-minute walk' off the dopamine menu instead of another hour of feeds.",
+            "origin": "TikTok and wellness communities — people design menus of starters (2-minute boosts), mains and desserts for their brains.",
+            "usageTip": "Positive and practical — use it to name the habit-swap, not to shame anyone's scrolling.",
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "ai-washing",
+            "term": "AI washing",
+            "meaning": "Claiming a product uses AI when it doesn't — or inflating how much AI it uses — because 'AI-powered' sells.",
+            "example": "It's a basic filter with a chatbot sticker on it. Pure AI washing.",
+            "origin": "Borrowed from 'greenwashing' — regulators and journalists coined it as every product suddenly became 'AI-powered'.",
+            "usageTip": "A skeptic's word — use it when the AI label smells like marketing, not engineering.",
+            "rating": "clean",
+            "status": "rising"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "d48-e1",
+            "type": "meaning",
+            "termId": "human",
+            "prompt": "An artist ends her caption with \"100% human\". She's saying her work…",
+            "options": [
+              "was made by a person, no AI",
+              "features portraits of humans",
+              "took a human amount of time",
+              "is rated for all audiences"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d48-e2",
+            "type": "chat_reply",
+            "termId": "glazing",
+            "chat": [
+              {
+                "from": "Kai",
+                "text": "he answered ONE email and she's calling him a visionary"
+              },
+              {
+                "from": "Ren",
+                "text": "the glazing is unreal 😭"
+              }
+            ],
+            "options": [
+              "she's praising him way too hard",
+              "he's cleaning the windows",
+              "she hired him",
+              "he's being ignored"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d48-e3",
+            "type": "vibe_check",
+            "termId": "dead-internet",
+            "sentence": "Fifty replies, all the same compliment reworded — dead internet energy.",
+            "natural": true,
+            "explanation": "'Dead internet' = the sense that the replies are bots/AI, not people. Identical reworded comments fit perfectly."
+          },
+          {
+            "id": "d48-e4",
+            "type": "meaning",
+            "termId": "npc",
+            "prompt": "Someone gets called an 'NPC' online. The accusation is that they…",
+            "options": [
+              "play too many video games",
+              "seem to run on a script — generic and predictable",
+              "work as a game developer",
+              "never leave their house"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d48-e5",
+            "type": "chat_reply",
+            "termId": "dopamine-menu",
+            "chat": [
+              {
+                "from": "Mia",
+                "text": "brain is fried, about to doomscroll for an hour"
+              },
+              {
+                "from": "Noor",
+                "text": "check the dopamine menu first — ten minute walk?"
+              }
+            ],
+            "options": [
+              "Noor wants Mia to pick a quick healthy boost instead",
+              "Noor is ordering takeout",
+              "Noor wants to scroll together",
+              "Noor thinks Mia needs a nap"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d48-e6",
+            "type": "vibe_check",
+            "termId": "ai-washing",
+            "sentence": "Their 'AI-powered toothbrush' is a normal toothbrush with an app. Classic AI washing.",
+            "natural": true,
+            "explanation": "'AI washing' = slapping an AI label on a product that doesn't really have AI — like greenwashing, but for AI."
+          },
+          {
+            "id": "d48-e7",
+            "type": "chat_reply",
+            "termId": "npc",
+            "chat": [
+              {
+                "from": "Dev",
+                "text": "asked the barista for 'the usual' and he just said 'have a nice day' to everything I said"
+              },
+              {
+                "from": "Ari",
+                "text": "that's an NPC response 💀"
+              }
+            ],
+            "options": [
+              "the barista was literally a game character",
+              "his replies sounded scripted and automatic",
+              "he was being rude on purpose",
+              "he didn't know the menu"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    }
+  ]
+}
