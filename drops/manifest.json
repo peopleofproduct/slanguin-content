@@ -346,6 +346,233 @@
           }
         ]
       }
+    },
+    {
+      "dropId": "drop-2026-52",
+      "weekOf": "2026-W52",
+      "publishedAt": "2026-12-21",
+      "pack": {
+        "schemaVersion": 2,
+        "id": "drop-2026-52",
+        "order": 102,
+        "title": "New Year, New Lingo",
+        "description": "Six terms to close out 2026: one for your New Year list, two for the group chat and three for how the year felt.",
+        "xpPerExercise": 12,
+        "terms": [
+          {
+            "id": "ins-and-outs",
+            "term": "ins and outs",
+            "meaning": "A New Year list of what you're keeping or starting (ins) and what you're leaving behind (outs).",
+            "example": "My 2027 ins and outs. Ins: library card, calling people back. Outs: replying “haha yeah” to everything.",
+            "origin": "An old magazine and newspaper list format that took off on TikTok in December 2023 and has come back around New Year since.",
+            "usageTip": "Works best when it's specific and a bit silly. Keep the outs about habits, not people you know.",
+            "rating": "clean",
+            "status": "mainstream"
+          },
+          {
+            "id": "lowkenuinely",
+            "term": "lowkenuinely",
+            "meaning": "“Low-key” and “genuinely” in one word: you sincerely mean it, but you're saying it casually.",
+            "example": "lowkenuinely had the best time tonight, thanks for dragging me out",
+            "origin": "Blend of “low-key” and “genuinely” that spread on TikTok from November 2025, partly as a joke about how overused both words are.",
+            "usageTip": "Usually opens the sentence. It's half a joke, so skip it when you need to sound serious.",
+            "firstSeenYear": 2025,
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "whimsy",
+            "term": "whimsy",
+            "meaning": "Choosing small, playful, magical touches in everyday life, just because they bring joy.",
+            "example": "Put a tiny hat on the houseplant. We need more whimsy in this flat.",
+            "origin": "A centuries-old English word that TikTok revived. By 2026 it was a full trend across fashion, home decor and daily routines.",
+            "usageTip": "It's about playfulness, not shopping. “Whimsymaxxing” is the all-in version.",
+            "rating": "clean",
+            "status": "mainstream"
+          },
+          {
+            "id": "friction-maxxing",
+            "term": "friction-maxxing",
+            "meaning": "Choosing the slower, less convenient way on purpose, because the effort feels good for you.",
+            "example": "Took the paper map instead of my phone. Got lost twice. Friction-maxxing is going great.",
+            "origin": "Coined by journalist Kathryn Jezer-Morton in The Cut in January 2026, using the internet's “-maxxing” ending.",
+            "usageTip": "Great for laughing at your own small struggles. Not a fair answer to someone who needs the easier option.",
+            "firstSeenYear": 2026,
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "copium",
+            "term": "copium",
+            "meaning": "A made-up drug for people in denial: the comforting story you tell yourself after a loss.",
+            "example": "“We lost 5–0 but we had more corners.” That's pure copium.",
+            "origin": "Blend of “cope” and “opium”, around since the early 2000s and spread by gaming communities. Merriam-Webster added it in September 2026.",
+            "usageTip": "Fine for sports, games and yourself. Unkind when someone is dealing with a real loss.",
+            "rating": "cheeky",
+            "status": "mainstream"
+          },
+          {
+            "id": "crine",
+            "term": "crine",
+            "meaning": "“Crying”, spelled the way it sounds. Usually means laughing so hard you're in tears.",
+            "example": "he waved back at someone who wasn't waving at him, I'm crine 😭",
+            "origin": "From African American Vernacular English (AAVE). Seen on Twitter by 2013, then went viral on TikTok and Instagram in 2025.",
+            "usageTip": "Nearly always about laughing, but check the context before you reply with a joke.",
+            "firstSeenYear": 2013,
+            "rating": "clean",
+            "status": "mainstream"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "d52-e1",
+            "type": "meaning",
+            "termId": "ins-and-outs",
+            "prompt": "Your friend posts “my 2027 ins and outs”. What are you about to read?",
+            "options": [
+              "Directions to their new place",
+              "What they're keeping and dropping next year",
+              "Their work hours for January",
+              "A list of people they've unfollowed"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d52-e2",
+            "type": "chat_reply",
+            "termId": "crine",
+            "chat": [
+              {
+                "from": "Zoe",
+                "text": "my grandad just answered the TV remote like a phone"
+              },
+              {
+                "from": "Sam",
+                "text": "I'M CRINE 😭"
+              }
+            ],
+            "options": [
+              "Sam is upset for him",
+              "Sam thinks Zoe is lying",
+              "Sam is laughing really hard"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "id": "d52-e3",
+            "type": "meaning",
+            "termId": "lowkenuinely",
+            "prompt": "“lowkenuinely this soup changed my life”. What's the tone?",
+            "options": [
+              "Sincere, but said casually",
+              "Angry about the soup",
+              "Politely lying to the cook",
+              "Asking for the recipe"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d52-e4",
+            "type": "vibe_check",
+            "termId": "friction-maxxing",
+            "sentence": "I got an app to order my groceries, cook my meals and answer my texts. Friction-maxxing!",
+            "natural": false,
+            "explanation": "That's the opposite. Friction-maxxing means picking the slower way on purpose, like cooking it yourself."
+          },
+          {
+            "id": "d52-e5",
+            "type": "chat_reply",
+            "termId": "copium",
+            "chat": [
+              {
+                "from": "Leo",
+                "text": "we only lost because the grass was too green"
+              },
+              {
+                "from": "Priya",
+                "text": "how much copium did you have today"
+              }
+            ],
+            "options": [
+              "Priya agrees about the grass",
+              "Priya thinks he's making excuses to feel better",
+              "Priya wants to play next time"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d52-e6",
+            "type": "vibe_check",
+            "termId": "whimsy",
+            "sentence": "I started writing my shopping lists as if a wizard sent me on a quest. Adding some whimsy.",
+            "natural": true,
+            "explanation": "Turning a boring chore into a tiny adventure is exactly what whimsy is about."
+          },
+          {
+            "id": "d52-e7",
+            "type": "meaning",
+            "termId": "friction-maxxing",
+            "prompt": "Who is friction-maxxing?",
+            "options": [
+              "Someone who argues in every group chat",
+              "Someone who orders in every night",
+              "Someone who upgrades their phone each year",
+              "Someone who bakes bread by hand when the shop is next door"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "id": "d52-e8",
+            "type": "chat_reply",
+            "termId": "ins-and-outs",
+            "chat": [
+              {
+                "from": "Mei",
+                "text": "ok ins and outs, go"
+              },
+              {
+                "from": "Tobi",
+                "text": "in: going to bed on time"
+              }
+            ],
+            "options": [
+              "out: “one more episode” at 2am",
+              "I live near the station",
+              "sure, what time does it open?"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d52-e9",
+            "type": "vibe_check",
+            "termId": "copium",
+            "sentence": "She studied for weeks, aced the exam and celebrated with friends. Total copium.",
+            "natural": false,
+            "explanation": "She won, so there's nothing to deny. Copium is for the excuses that come after a loss."
+          },
+          {
+            "id": "d52-e10",
+            "type": "chat_reply",
+            "termId": "lowkenuinely",
+            "chat": [
+              {
+                "from": "Ana",
+                "text": "was the surprise party too much?"
+              },
+              {
+                "from": "Jude",
+                "text": "lowkenuinely it made my whole year"
+              }
+            ],
+            "options": [
+              "Jude hated it",
+              "Jude truly loved it",
+              "Jude forgot about it"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
     }
   ]
 }
