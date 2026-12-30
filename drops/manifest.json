@@ -573,6 +573,224 @@
           }
         ]
       }
+    },
+    {
+      "dropId": "drop-2026-53",
+      "weekOf": "2026-W53",
+      "publishedAt": "2026-12-28",
+      "pack": {
+        "schemaVersion": 2,
+        "id": "drop-2026-53",
+        "order": 103,
+        "title": "Fresh Start, Fresh Slang",
+        "description": "Six terms to carry into 2027: spot a faker, catch a copy-paster and find a reason to put the phone down.",
+        "xpPerExercise": 12,
+        "terms": [
+          {
+            "id": "larping",
+            "term": "larping",
+            "meaning": "Pretending to be something you're not, usually to look cooler, richer or deeper than you are.",
+            "example": "He bought hiking boots for the photo and went straight home. He's larping as an outdoors guy.",
+            "origin": "From LARP, “live action role-playing”, a hobby where players act out characters in person. The slang sense grew online and took off in 2026.",
+            "usageTip": "It accuses someone of faking, so keep it for jokes about yourself or close friends. Actual LARPers are just having fun.",
+            "rating": "cheeky",
+            "status": "mainstream"
+          },
+          {
+            "id": "meat-proxy",
+            "term": "meat proxy",
+            "meaning": "Someone who passes along an AI's answer without reading, checking or understanding it.",
+            "example": "I asked for your opinion, not a pasted chatbot answer. Don't be a meat proxy.",
+            "origin": "Spread from a developer's August 2026 blog post about coworkers forwarding chatbot replies. A “proxy” passes messages between computers.",
+            "usageTip": "Funny about yourself, sharp about a coworker. Asking “did you check this?” usually goes down better.",
+            "firstSeenYear": 2026,
+            "rating": "cheeky",
+            "status": "rising"
+          },
+          {
+            "id": "boy-kibble",
+            "term": "boy kibble",
+            "meaning": "A very plain bowl of minced meat and rice, eaten for protein and named after dry dog food.",
+            "example": "Too tired to cook properly. It's boy kibble again tonight.",
+            "origin": "A TikTok food joke from early 2026, seen as the answer to 2023's “girl dinner”. Gym creators made it popular.",
+            "usageTip": "It's a joke about lazy cooking, not a meal plan. Anyone can have a boy kibble night.",
+            "firstSeenYear": 2026,
+            "rating": "clean",
+            "status": "rising"
+          },
+          {
+            "id": "hopecore",
+            "term": "hopecore",
+            "meaning": "Short, uplifting videos and posts about kindness, joy and people being good to each other.",
+            "example": "My feed is all hopecore today. A whole street threw their postman a birthday party.",
+            "origin": "Grew on TikTok around 2023 as a cheerful answer to gloomy feeds. The “-core” ending names a style or mood.",
+            "usageTip": "Great for sharing something sweet. It can feel hollow as a reply to someone who's having a hard time.",
+            "firstSeenYear": 2023,
+            "rating": "clean",
+            "status": "plateau"
+          },
+          {
+            "id": "hopium",
+            "term": "hopium",
+            "meaning": "A made-up drug for unrealistic optimism: believing it will work out when the signs say it won't.",
+            "example": "Ten points behind with two games left and he's planning the victory party. That's hopium.",
+            "origin": "Blend of “hope” and “opium”, common in sports, gaming and crypto communities. It's the partner word to “copium”.",
+            "usageTip": "Hopium comes before the result, copium comes after. Go easy when someone really needs the hope.",
+            "rating": "cheeky",
+            "status": "mainstream"
+          },
+          {
+            "id": "going-analog",
+            "term": "going analog",
+            "meaning": "Swapping some screen time for offline things, like paper books, film cameras and board games.",
+            "example": "I'm going analog on Sundays. If you need me, knock.",
+            "origin": "Analog means non-digital. Gen Z made it a lifestyle trend in 2026 as people grew tired of feeds and AI content.",
+            "usageTip": "Most people mean “less screen”, not “no phone”. Posting about it all day rather spoils the point.",
+            "rating": "clean",
+            "status": "mainstream"
+          }
+        ],
+        "exercises": [
+          {
+            "id": "d53-e1",
+            "type": "meaning",
+            "termId": "going-analog",
+            "prompt": "Your friend says they're “going analog” this weekend. What's the plan?",
+            "options": [
+              "Buying a faster laptop",
+              "Starting a podcast",
+              "Books, board games and less screen time",
+              "Deleting all their old photos"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "id": "d53-e2",
+            "type": "chat_reply",
+            "termId": "larping",
+            "chat": [
+              {
+                "from": "Ivy",
+                "text": "he's got a guitar on his back in every photo"
+              },
+              {
+                "from": "Omar",
+                "text": "has he ever played it?"
+              },
+              {
+                "from": "Ivy",
+                "text": "never. he's larping"
+              }
+            ],
+            "options": [
+              "He's faking the musician look",
+              "He's teaching guitar",
+              "He's lost his guitar"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d53-e3",
+            "type": "meaning",
+            "termId": "meat-proxy",
+            "prompt": "Who is being a meat proxy?",
+            "options": [
+              "Someone who cooks for the whole team",
+              "Someone who forwards a chatbot's answer without reading it",
+              "Someone who refuses to use AI",
+              "Someone who joins meetings on time"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d53-e4",
+            "type": "vibe_check",
+            "termId": "hopecore",
+            "sentence": "This video of strangers helping push a stuck bus is pure hopecore.",
+            "natural": true,
+            "explanation": "Strangers being kind for no reward? That's hopecore at its best."
+          },
+          {
+            "id": "d53-e5",
+            "type": "chat_reply",
+            "termId": "hopium",
+            "chat": [
+              {
+                "from": "Ben",
+                "text": "if we win the next nine games and everyone else loses, we're champions"
+              },
+              {
+                "from": "Lina",
+                "text": "pass the hopium"
+              }
+            ],
+            "options": [
+              "Lina is sure they'll win",
+              "Lina wants to change teams",
+              "Lina thinks Ben is being wildly optimistic"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "id": "d53-e6",
+            "type": "vibe_check",
+            "termId": "boy-kibble",
+            "sentence": "She spent four hours on a three-course dinner with homemade pasta. Classic boy kibble.",
+            "natural": false,
+            "explanation": "Far too fancy! Boy kibble is the plain mince-and-rice bowl you make when you can't be bothered."
+          },
+          {
+            "id": "d53-e7",
+            "type": "meaning",
+            "termId": "hopium",
+            "prompt": "What's the difference between hopium and copium?",
+            "options": [
+              "Hopium is for games, copium is for school",
+              "Hopium comes before the result, copium comes after a loss",
+              "Hopium is sad, copium is happy",
+              "There isn't one"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "id": "d53-e8",
+            "type": "vibe_check",
+            "termId": "going-analog",
+            "sentence": "I'm going analog this year, so I bought a second phone just for scrolling.",
+            "natural": false,
+            "explanation": "Going analog means less scrolling, not a spare device for it. A paperback would fit better."
+          },
+          {
+            "id": "d53-e9",
+            "type": "chat_reply",
+            "termId": "meat-proxy",
+            "chat": [
+              {
+                "from": "Tess",
+                "text": "why does your message end with “let me know if you'd like a shorter version”?"
+              },
+              {
+                "from": "Raj",
+                "text": "ok I was a meat proxy, sorry 😅"
+              }
+            ],
+            "options": [
+              "Raj pasted an AI reply without checking it",
+              "Raj wrote it very carefully",
+              "Raj wants a shorter message from Tess"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "id": "d53-e10",
+            "type": "vibe_check",
+            "termId": "larping",
+            "sentence": "She's trained as a nurse for years and works at the hospital. She's larping as a nurse.",
+            "natural": false,
+            "explanation": "She's the real thing. Larping is for people pretending to be something they're not."
+          }
+        ]
+      }
     }
   ]
 }
